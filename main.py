@@ -1,3 +1,7 @@
+"""Dispatch via a take-all fast path, packed-field capacity DP, packed-field
+value DP, or bounded branch-and-bound with meet-in-the-middle fallback.
+"""
+
 import os
 import sys
 from array import array
