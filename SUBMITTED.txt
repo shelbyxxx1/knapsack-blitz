@@ -1,0 +1,4 @@
+submission: 01a256fb-c004-74c3-a252-f661c9f5c760
+competition: u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313
+commit: ffa0d15a333fb79f0b680f3d1c04bf5c11be3054
+date: 2026-12-09 WIB
